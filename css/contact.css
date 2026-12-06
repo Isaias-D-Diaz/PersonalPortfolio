@@ -1,0 +1,108 @@
+/*
+    Student Name: Isaias Diaz
+    File Name: contact.css
+    Date: November 1, 2026
+*/
+
+/* Contact form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-note {
+    font-style: italic;
+    color: #526b75;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #9aabb2;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    background-color: #f8fbfc;
+}
+
+/* Input focus styling */
+input:focus,
+textarea:focus {
+    background-color: white;
+    border-color: #1e3a5f;
+}
+
+/* Keyboard focus styling */
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #67afcb;
+    outline-offset: 3px;
+}
+
+/* Submit button styling */
+button {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #67afcb;
+    color: #183440;
+    transform: translateY(-2px);
+}
+
+/* Data table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #b5cbd3;
+}
+
+th {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+/* Zebra striping */
+tbody tr:nth-child(even) {
+    background-color: #e4f1f6;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+/* Mobile responsive table styling */
+@media screen and (max-width: 600px) {
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+}
