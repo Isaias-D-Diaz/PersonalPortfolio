@@ -37,6 +37,13 @@ header p {
     margin-bottom: 0;
 }
 
+header {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
 /* Navigation styling */
 nav {
     background-color: #183440;
@@ -132,6 +139,57 @@ footer {
 
 footer p {
     margin-bottom: 0;
+}
+
+/* Project screenshots and videos */
+main img, main video {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 10px 0 20px;
+    border-radius: 8px;
+}
+
+main img {
+    border: 1px solid #ccc;
+}
+
+/* Individual page header backgrounds */
+
+header {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.home-header {
+    background-image:
+        linear-gradient(rgba(24, 52, 64, 0.75),
+                        rgba(24, 52, 64, 0.75)),
+        url("../images/home-background.png");
+}
+
+.about-header {
+    background-image:
+        linear-gradient(rgba(24, 52, 64, 0.75),
+                        rgba(24, 52, 64, 0.75)),
+        url("../images/about-background.png");
+}
+
+.projects-header {
+    background-image:
+        linear-gradient(rgba(24, 52, 64, 0.75),
+                        rgba(24, 52, 64, 0.75)),
+        url("../images/projects-background.png");
+}
+
+.contact-header {
+    background-image:
+        linear-gradient(rgba(24, 52, 64, 0.75),
+                        rgba(24, 52, 64, 0.75)),
+        url("../images/contact-background.png");
 }
 
 /* Mobile responsive styling */
